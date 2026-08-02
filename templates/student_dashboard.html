@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <style>
+    body {
+      font-family: 'Segoe UI';
+      background-color: #fff5ee;
+      text-align: center;
+      padding: 40px;
+    }
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      width: 60%;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ccc;
+    }
+    th {
+      background-color: #ff7f50;
+      color: white;
+    }
+    a {
+      color: #ff7f50;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome, {{ data.name }}</h1>
+
+  <table>
+    <tr><th>Student ID</th><td>{{ data.student_id }}</td></tr>
+    <tr><th>Name</th><td>{{ data.name }}</td></tr>
+    <tr><th>DOB</th><td>{{ data.dob }}</td></tr>
+    <tr><th>Email</th><td>{{ data.email }}</td></tr>
+    <tr><th>Address</th><td>{{ data.address }}</td></tr>
+    <tr><th>Attendance (%)</th><td>{{ data.attendance or 'Not Updated' }}</td></tr>
+    <tr><th>Result (%)</th><td>{{ data.result or 'Not Updated' }}</td></tr>
+  </table>
+
+  <br>
+  <a href="/logout">Logout</a>
+</body>
+</html>

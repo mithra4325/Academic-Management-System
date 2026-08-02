@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Students</title>
+  <style>
+    body {
+      font-family: 'Segoe UI';
+      background-color: #fff5ee;
+      text-align: center;
+      padding: 40px;
+    }
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      width: 80%;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ccc;
+    }
+    th {
+      background-color: #ff7f50;
+      color: white;
+    }
+    a {
+      color: #ff7f50;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>All Students</h1>
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>DOB</th>
+      <th>Email</th>
+      <th>Address</th>
+      <th>Attendance</th>
+      <th>Result</th>
+    </tr>
+    {% for s in data %}
+    <tr>
+      <td>{{ s.student_id }}</td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.dob }}</td>
+      <td>{{ s.email }}</td>
+      <td>{{ s.address }}</td>
+      <td>{{ s.attendance or 'N/A' }}</td>
+      <td>{{ s.result or 'N/A' }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  <br>
+  <a href="/faculty_dashboard">Back to Dashboard</a>
+</body>
+</html>
