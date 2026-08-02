@@ -6,19 +6,19 @@ Provides a basic dashboard for adding and viewing results and attendance.
 Demonstrates integration of a web interface with a relational database for CRUD operations.
 Serves as a foundation for future expansion into a full college management system.
 
-Technologies Used
+**Technologies Used**
+
 Backend:
+_Python
+Flask_
 
-Python
-Flask
 Frontend:
-
-HTML
+_HTML
 CSS
+_
 Database:
+_MySQL_
 
-MySQL
 Tools:
-
-VS Code
-MySQL Workbench
+_VS Code
+MySQL Workbench_
